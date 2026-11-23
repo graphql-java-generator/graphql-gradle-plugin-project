@@ -87,10 +87,22 @@
 * Needs at least java 17 (tested with Java 25)
 
 
-## Not release yet
+## 4.0.3
+
+All modes (client and server):
+* Upgrade of spring-boot-starter-parent from 4.0.1 to 4.2.0
+* Upgrade of maven and plexus dependencies (including plexus-utils up to 4.1.0, to solve security issues)
+* Upgrade of minor other dependencies
 
 Gradle plugin:
 * Issue #26 and #28: remove gradle 10 compatibility warning
+
+client mode:
+* Issue #241: in some specific case, the client error management would raise this error : Databind Cannot invoke "java.util.Map.keySet()" because "this.extensionsAsMapOfJsonNode" is null
+
+Internal issue:
+* The maven project would not build with java 21 or java 25
+* Removed wrong javaagent in pom.xml (would throw errors with running junit under eclipse)
 
 
 ## 4.0.2

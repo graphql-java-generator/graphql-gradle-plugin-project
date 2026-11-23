@@ -42,7 +42,7 @@ task cleanSamplesCode() {
 	// The action for this task is to delete the customTemplateMavenFolder folder (defined in the properties file)
 	doLast {
 		println "Deleting folder: ${customTemplateGradleFolder}"
-		delete "${customTemplateGradleFolder}/*"
+		delete "${customTemplateGradleFolder}"
 	}
 }
 
